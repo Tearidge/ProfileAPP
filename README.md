@@ -46,8 +46,9 @@ ProfileApp/
 ├── components/
 │   └── ProfileCard.js
 ├── assets/
-│   ├── ada.png
+│   ├── baris.png
 │   ├── grace.png
-│   └── hedy.png
+│   └── dusan.png
 └── README.md
 ```
+
